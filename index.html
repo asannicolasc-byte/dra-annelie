@@ -484,16 +484,20 @@ const EMAIL = "abbachmann11@gmail.com";
 
 const COLORS = {"Toxina botulínica":"var(--ice)","Tercio medio":"var(--butter)","Rinomodelación":"var(--peri)","Labios":"var(--blush)","Mentón":"var(--lime)","Peeling + Pink Glow":"var(--peach)","Código de barras":"var(--lav)"};
 const CASES = [
+ ["toxina-02","Toxina botulínica","v","","Frente lisa y descansada, sin perder expresión"],
+ ["rino-06","Rinomodelación","h","Paciente masculino","Dorso más recto y perfil armónico"],
  ["labios-01","Labios","h","","Hidratación y definición sutil"],
  ["rino-01","Rinomodelación","h","","Perfil más armónico sin cirugía"],
  ["tercio-01","Tercio medio","h","Surcos","Soporte facial y suavizado de surcos"],
  ["peeling-01","Peeling + Pink Glow","h","","Piel más uniforme y luminosa"],
  ["labios-02","Labios","h","","Volumen suave, proporción respetada"],
- ["menton-01","Mentón","h","","Proyección de mentón para equilibrar el perfil"],
+ ["menton-01","Rinomodelación + Mentón","h","","Perfil equilibrado: nariz y mentón en armonía"],
+ ["labios-07","Labios","h","","Volumen suave y contorno definido"],
  ["rino-02","Rinomodelación","h","Paciente masculino","Corrección del dorso nasal"],
  ["tercio-03","Tercio medio","h","Ojeras","Ojeras más suaves, mirada fresca"],
  ["codigo-01","Código de barras","v","","Suavizado de líneas finas peribucales"],
  ["labios-03","Labios","h","","Perfilado natural del contorno"],
+ ["toxina-03","Toxina botulínica","v","Paciente masculino","Suavizado de frente y entrecejo"],
  ["toxina-01","Toxina botulínica","h","","Suavizado de líneas de expresión"],
  ["rino-03","Rinomodelación","h","","Perfil equilibrado"],
  ["tercio-02","Tercio medio","h","Surcos","Rostro más descansado"],
@@ -505,7 +509,7 @@ const CASES = [
  ["peeling-03","Peeling + Pink Glow","h","","Textura y luminosidad renovadas"],
  ["rino-05","Rinomodelación","h","","Dorso más recto y natural"],
  ["labios-06","Labios","h","","Más hidratación, misma esencia"]
-].map(([f,cat,l,tag,note]) => ({src:`${f}.jpg`,cat,layout:l==="v"?"vertical":"horizontal",tag,note}));
+].map(([f,cat,l,tag,note]) => ({src:`${f}.jpg`,cat,cats:cat.split(" + "),layout:l==="v"?"vertical":"horizontal",tag,note}));
 
 const TREATMENTS = [
   ["Toxina botulínica","Suaviza las líneas de expresión de frente, entrecejo y patas de gallo, manteniendo la naturalidad de tus gestos."],
@@ -517,7 +521,7 @@ const TREATMENTS = [
   ["Código de barras","Suavizado de las líneas finas peribucales."]
 ];
 const CATS = ["Todos","Toxina botulínica","Tercio medio","Rinomodelación","Labios","Mentón","Peeling + Pink Glow","Código de barras"];
-const ALT = {"Toxina botulínica":"toxina botulínica","Tercio medio":"tratamiento de tercio medio","Rinomodelación":"rinomodelación","Labios":"tratamiento de labios","Mentón":"proyección de mentón","Peeling + Pink Glow":"peeling y Pink Glow","Código de barras":"tratamiento de código de barras"};
+const ALT = {"Rinomodelación + Mentón":"rinomodelación y proyección de mentón","Toxina botulínica":"toxina botulínica","Tercio medio":"tratamiento de tercio medio","Rinomodelación":"rinomodelación","Labios":"tratamiento de labios","Mentón":"proyección de mentón","Peeling + Pink Glow":"peeling y Pink Glow","Código de barras":"tratamiento de código de barras"};
 
 const $ = s => document.querySelector(s);
 let cat = "Todos", sub = null, visible = [], idx = 0, lastFocus = null;
@@ -574,7 +578,7 @@ subs.addEventListener("click", e => {
 });
 const tagHTML = c => `${c.cat}${c.tag ? ` <em>· ${c.tag}</em>` : ""}`;
 function render(){
-  visible = CASES.filter(c => (cat === "Todos" || c.cat === cat) && (!sub || c.tag.includes(sub)));
+  visible = CASES.filter(c => (cat === "Todos" || c.cats.includes(cat)) && (!sub || c.tag.includes(sub)));
   $("#grid").innerHTML = visible.map((c,i) => `
     <button class="case" data-i="${i}" aria-label="Ver caso: ${c.cat}, ${c.note}">
       <div class="case-img ${c.layout === "vertical" ? "v" : "h"}">
@@ -582,7 +586,7 @@ function render(){
         <span class="ba b">Antes</span><span class="ba a">Después</span>
       </div>
       <div class="case-meta">
-        <span class="tag" style="--c:${COLORS[c.cat]}">${tagHTML(c)}</span>
+        <span class="tag" style="--c:${COLORS[c.cats[0]]}">${tagHTML(c)}</span>
         <span class="case-note">${c.note}</span>
       </div>
     </button>`).join("");
@@ -596,7 +600,7 @@ function show(i){
   idx = (i + visible.length) % visible.length;
   const c = visible[idx];
   $("#lb-img").src = c.src; $("#lb-img").alt = `Antes y después de ${ALT[c.cat]}`;
-  $("#lb-cat").innerHTML = tagHTML(c); $("#lb-cat").style.setProperty("--c", COLORS[c.cat]);
+  $("#lb-cat").innerHTML = tagHTML(c); $("#lb-cat").style.setProperty("--c", COLORS[c.cats[0]]);
   $("#lb-note").textContent = c.note;
   $("#lb-desc").textContent = c.layout === "vertical" ? "Arriba: antes. Abajo: después." : "Izquierda: antes. Derecha: después.";
   $("#lb-count").textContent = `Caso ${idx+1} de ${visible.length}`;
