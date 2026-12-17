@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Annelie Bachmann | Armonización orofacial natural</title>
+<meta name="description" content="Cirujana dentista dedicada a la estética facial. Tratamientos faciales naturales, diseñados a tu medida, para lograr tu mejor versión.">
+<meta property="og:title" content="Dra. Annelie Bachmann | Armonización orofacial natural">
+<meta property="og:description" content="Tratamientos faciales naturales, diseñados a tu medida, para lograr tu mejor versión.">
+<meta property="og:image" content="images/cases/labios-01.jpg">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#7B3F8C; --orchid:#B88CBF; --ink:#1E1424; --ink-soft:#5B4E60;
+  --paper:#FAF8FD; --white:#fff;
+  --peri:#C7C3F7; --butter:#FFE27A; --lime:#DDF37A; --blush:#FFC9DC; --peach:#FFC2A1; --lav:#E6D3F1; --ice:#CFE6FF;
+  --glow:linear-gradient(135deg,#FF9A5C 0%,#FF7FA8 45%,#B88CBF 100%);
+  --line:rgba(30,20,36,.12);
+  --display:"Bricolage Grotesque", "Arial Rounded MT Bold", system-ui, sans-serif;
+  --sans:"Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:1240px; --gutter:clamp(16px,4vw,40px); --r-lg:34px; --r-md:24px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2.5px solid var(--plum);outline-offset:3px;border-radius:8px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.035em;line-height:.95}
+h2{font-size:clamp(2.4rem,5.6vw,4.4rem)}
+h3{font-size:1.45rem;letter-spacing:-.02em;line-height:1.05}
+.lede{color:var(--ink-soft);max-width:54ch;font-size:1.08rem}
+.sec{padding:clamp(64px,9vw,120px) 0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.55em;padding:.95em 1.55em;border-radius:999px;font-weight:700;font-size:.98rem;text-decoration:none;white-space:nowrap;transition:transform .15s, background .2s, color .2s}
+.btn:active{transform:scale(.97)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--plum)}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white:hover{background:var(--lime)}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-line-w{border:2px solid #fff;color:#fff}
+.btn-line-w:hover{background:#fff;color:var(--ink)}
+
+/* stickers */
+.sticker{display:inline-flex;align-items:center;gap:.45em;padding:.5em 1em;border-radius:999px;font-weight:700;font-size:.9rem;color:var(--ink);border:3px solid #fff;box-shadow:0 6px 16px -6px rgba(30,20,36,.35);white-space:nowrap}
+.smile{width:58px;height:58px;filter:drop-shadow(0 6px 10px rgba(30,20,36,.25))}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(250,248,253,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-logo img{height:34px;width:auto}
+.nav-logo span{font-weight:700;font-size:.98rem;letter-spacing:-.01em;line-height:1.1}
+.nav-logo small{display:block;font-weight:500;font-size:.78rem;color:var(--ink-soft)}
+.nav-links{display:flex;gap:6px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px}
+.nav-links a{display:block;text-decoration:none;font-weight:600;font-size:.92rem;padding:.5em 1em;border-radius:999px}
+.nav-links a:hover{background:var(--lav)}
+.nav-cta{padding:.75em 1.3em;font-size:.92rem}
+.burger{display:none;width:46px;height:46px;border-radius:50%;background:#fff;border:1px solid var(--line);align-items:center;justify-content:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:18px;height:2px;border-radius:2px;background:var(--ink);position:relative;transition:.25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.menu-open .burger span{background:transparent}
+.menu-open .burger span::before{top:0;transform:rotate(45deg)}
+.menu-open .burger span::after{top:0;transform:rotate(-45deg)}
+.mobile-menu{display:none}
+
+/* hero bento */
+.hero{padding:12px 0 22px}
+.bento{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;gap:14px}
+.b-main{grid-row:1/3;background:var(--peri);border-radius:var(--r-lg);padding:clamp(28px,4.4vw,60px);display:flex;flex-direction:column;justify-content:space-between;min-height:640px;position:relative;overflow:hidden}
+.b-main::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-160px;bottom:-180px;background:radial-gradient(circle,#fff 0%,rgba(255,255,255,0) 65%);opacity:.55}
+.kicker{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;background:var(--lime);border-radius:999px;padding:.45em 1em;font-weight:700;font-size:.88rem}
+.hero h1{font-size:clamp(3.4rem,8.6vw,7.6rem);margin:28px 0 22px;max-width:9ch}
+.hero .lede{color:#3D3350;font-size:1.15rem;margin-bottom:26px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-bottom:30px}
+.hero-chips li{background:rgba(255,255,255,.75);border-radius:999px;padding:.45em 1em;font-weight:600;font-size:.9rem;display:flex;align-items:center;gap:8px}
+.hero-chips li::before{content:"✦";color:var(--plum);font-size:.8rem}
+.actions{display:flex;flex-wrap:wrap;gap:10px;position:relative;z-index:1}
+.ba-slider{grid-row:1/3;position:relative;border-radius:var(--r-lg);overflow:hidden;background:var(--lav);min-height:560px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.ba-slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba-slider .before{clip-path:inset(0 calc(100% - var(--pos,50%)) 0 0)}
+.ba-handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(30,20,36,.08);pointer-events:none}
+.ba-knob{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;gap:2px;box-shadow:0 8px 22px -6px rgba(30,20,36,.45);color:var(--ink)}
+.ba-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;z-index:3}
+.ba-range:focus-visible + .ba-handle .ba-knob{outline:3px solid var(--plum);outline-offset:3px}
+.ba-lbl{position:absolute;bottom:20px;z-index:2;pointer-events:none}
+.ba-lbl.l{left:20px;background:#fff}.ba-lbl.r{right:20px;background:var(--ink);color:#fff;border-color:var(--ink)}
+.ba-tabs{position:absolute;top:18px;left:18px;right:18px;z-index:4;display:flex;gap:6px;flex-wrap:wrap}
+.ba-tab{padding:.45em .95em;border-radius:999px;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);font-weight:700;font-size:.85rem}
+.ba-tab[aria-pressed="true"]{background:var(--ink);color:#fff}
+.ba-slider .smile{position:absolute;right:20px;top:70px;z-index:2;pointer-events:none;transform:rotate(12deg)}
+.ba-hint{position:absolute;left:50%;transform:translateX(-50%);bottom:74px;z-index:2;pointer-events:none;background:var(--lime);transition:opacity .4s}
+.ba-slider.touched .ba-hint{opacity:0}
+.pop{animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+.pop.d1{animation-delay:.35s}.pop.d2{animation-delay:.55s}.pop.d3{animation-delay:.75s}
+@keyframes pop{from{opacity:0;transform:scale(.4) rotate(0)}}
+
+/* marquee */
+.marquee{background:var(--ink);color:#fff;overflow:hidden;padding:20px 0;margin-top:8px}
+.marquee-track{display:flex;width:max-content;animation:scroll 32s linear infinite}
+.marquee span{font-family:var(--display);font-weight:700;font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:-.02em;white-space:nowrap;display:flex;align-items:center;gap:28px;padding-right:28px}
+.marquee span::after{content:"✦";font-size:1rem}
+.marquee span:nth-child(5n+1)::after{color:var(--lime)}
+.marquee span:nth-child(5n+2)::after{color:var(--blush)}
+.marquee span:nth-child(5n+3)::after{color:var(--butter)}
+.marquee span:nth-child(5n+4)::after{color:var(--peri)}
+.marquee span:nth-child(5n)::after{color:var(--peach)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.about-photo{border-radius:var(--r-lg);overflow:hidden;min-height:560px;position:relative;background:var(--glow)}
+.about-photo img.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about-ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(28px,4vw,48px);color:#fff}
+.about-ph{align-items:center;text-align:center;gap:28px}
+.about-ph .portrait{width:min(78%,400px);aspect-ratio:1;border-radius:50%;border:6px solid #fff;box-shadow:0 24px 50px -20px rgba(80,20,60,.45)}
+.about-ph .hola{position:absolute;top:clamp(24px,4vw,40px);left:clamp(24px,4vw,40px);background:var(--lime);transform:rotate(-6deg)}
+.about-ph{justify-content:center}
+.about-ph blockquote{font-family:var(--display);font-weight:700;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.04;letter-spacing:-.03em;max-width:18ch}
+.about-copy{background:#fff;border-radius:var(--r-lg);padding:clamp(28px,4.4vw,56px);border:1px solid var(--line)}
+.about-copy h2{margin-bottom:24px}
+.about-copy p{color:var(--ink-soft);max-width:58ch}
+.about-copy p+p{margin-top:14px}
+.creds{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.creds li{border-radius:16px;padding:12px 16px;font-size:.92rem;line-height:1.3}
+.creds li b{display:block;font-weight:700}
+.creds li:nth-child(1){background:var(--lav)}
+.creds li:nth-child(2){background:var(--butter)}
+.creds li:nth-child(3){background:var(--lime)}
+
+/* values bento */
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.tile{border-radius:var(--r-md);padding:28px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.tile .ico{width:52px;height:52px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.tile h3{margin-bottom:8px}
+.tile p{font-size:.98rem;color:#3A2F40}
+.t1{background:var(--blush)}.t2{background:var(--peri)}.t3{background:var(--butter)}.t4{background:var(--lime)}.t5{background:var(--lav)}
+.t-quote{background:var(--plum);color:#fff;justify-content:flex-end}
+.t-quote p{font-family:var(--display);font-weight:700;font-size:1.7rem;line-height:1.02;letter-spacing:-.03em;color:#fff}
+.t-quote cite{font-style:normal;font-size:.9rem;opacity:.8;margin-top:12px;display:block}
+
+/* results */
+.results-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.results-head .lede{margin-top:14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:34px}
+.filter{padding:.6em 1.15em;border-radius:999px;font-size:.93rem;font-weight:700;background:#fff;border:1.5px solid var(--line);display:inline-flex;align-items:center;gap:8px;transition:background .2s,color .2s,border-color .2s}
+.filter i{width:10px;height:10px;border-radius:50%;background:var(--c,var(--ink))}
+.filter:hover{border-color:var(--ink)}
+.filter[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.subfilters{display:flex;gap:8px;margin-top:12px}
+.subfilters[hidden]{display:none}
+.sub{padding:.4em .95em;border-radius:999px;font-size:.86rem;font-weight:700;background:var(--butter)}
+.sub[aria-pressed="true"]{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.case{text-align:left;border-radius:var(--r-md);overflow:hidden;background:#fff;display:flex;flex-direction:column;border:1px solid var(--line)}
+.case-img{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--lav)}
+.case-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.case:hover .case-img img{transform:scale(1.04)}
+.ba{position:absolute;font-size:.74rem;font-weight:700;padding:.35em .8em;border-radius:999px;background:#fff;color:var(--ink)}
+.h .ba.b{left:10px;bottom:10px}.h .ba.a{left:calc(50% + 10px);bottom:10px;background:var(--ink);color:#fff}
+.v .ba.b{left:10px;top:10px}.v .ba.a{left:10px;top:calc(50% + 10px);background:var(--ink);color:#fff}
+.case-meta{padding:14px 16px 18px;display:grid;gap:8px;justify-items:start}
+.tag{font-size:.8rem;font-weight:700;padding:.3em .8em;border-radius:999px;background:var(--c)}
+.tag em{font-style:normal;font-weight:600;opacity:.7}
+.case-note{font-weight:600;line-height:1.35}
+.disclaimer{margin-top:26px;font-size:.88rem;color:var(--ink-soft)}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(30,20,36,.8);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .22s}
+.lb.open{opacity:1;pointer-events:auto}
+.lb-box{background:#fff;border-radius:30px;max-width:980px;width:100%;max-height:calc(100vh - 40px);display:grid;grid-template-columns:1.4fr 1fr;overflow:hidden;position:relative;transform:translateY(10px) scale(.98);transition:transform .22s}
+.lb.open .lb-box{transform:none}
+.lb-img{background:var(--lav);display:flex;align-items:center;justify-content:center;min-height:0}
+.lb-img img{max-height:calc(100vh - 40px);width:100%;object-fit:contain}
+.lb-info{padding:36px 30px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.lb-info h3{font-size:2.2rem}
+.lb-info p{color:var(--ink-soft)}
+.lb-count{font-size:.88rem;margin-top:auto}
+.lb-nav{display:flex;gap:10px}
+.lb-btn{width:48px;height:48px;border-radius:50%;background:var(--paper);border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center}
+.lb-btn:hover{background:var(--ink);color:#fff}
+.lb-close{position:absolute;top:16px;right:16px;background:#fff}
+
+/* treatments */
+.treat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.tcard{border-radius:var(--r-md);padding:26px;min-height:230px;display:flex;flex-direction:column;gap:12px;background:var(--c)}
+.tcard:first-child{grid-column:span 2}
+.tcard p{color:#3A2F40;font-size:.97rem;flex:1}
+.tcard a{align-self:flex-start;font-weight:700;font-size:.9rem;text-decoration:none;background:#fff;border-radius:999px;padding:.5em 1.05em}
+.tcard a:hover{background:var(--ink);color:#fff}
+
+/* testimonials */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.testi{border-radius:var(--r-md);padding:28px;background:#fff;border:1px solid var(--line)}
+.testi p{font-size:1.03rem}
+.testi footer{margin-top:16px;font-size:.88rem;color:var(--ink-soft)}
+.testi footer b{color:var(--ink)}
+.testi-empty{margin-top:40px;border-radius:var(--r-lg);background:var(--butter);padding:clamp(28px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;position:relative;overflow:hidden}
+.testi-empty p{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,3.6vw,2.8rem);line-height:1;letter-spacing:-.035em;max-width:16ch}
+.testi-empty .smile{position:absolute;right:28%;top:-8px;transform:rotate(-14deg);width:64px;height:64px}
+
+/* contact */
+.contact{background:var(--glow);border-radius:var(--r-lg);padding:clamp(30px,5.5vw,72px);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,60px)}
+.contact h2{color:#fff;margin-bottom:18px}
+.contact .lede{color:rgba(255,255,255,.92);margin-bottom:28px}
+.contact-links{display:flex;flex-wrap:wrap;gap:10px}
+.copy-mail{font-weight:700;font-size:.9rem;color:#fff;text-decoration:underline;text-underline-offset:3px;margin-top:14px;display:inline-block}
+.form-alt{font-size:.85rem;font-weight:600}
+.form-alt a{color:#fff}
+.form{background:rgba(255,255,255,.2);border:1.5px solid rgba(255,255,255,.5);backdrop-filter:blur(12px);border-radius:var(--r-md);padding:26px;display:grid;gap:14px}
+.form label{display:grid;gap:6px;font-size:.88rem;font-weight:700}
+.form input,.form select,.form textarea{font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:0;border-radius:14px;padding:.85em 1em;width:100%}
+.form textarea{min-height:110px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2.5px solid var(--ink);outline-offset:1px}
+.form .btn{justify-self:start}
+.form-note{font-size:.82rem;opacity:.9}
+
+/* footer */
+.foot{background:var(--plum);color:#fff;border-radius:var(--r-lg) var(--r-lg) 0 0;margin-top:clamp(64px,9vw,120px);padding:48px 0 36px}
+.foot-in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.foot img{height:110px;width:auto}
+.foot nav{display:flex;gap:6px;flex-wrap:wrap}
+.foot nav a{text-decoration:none;font-weight:600;font-size:.92rem;padding:.45em .9em;border-radius:999px}
+.foot nav a:hover{background:rgba(255,255,255,.15)}
+.foot small{display:block;width:100%;opacity:.75;font-size:.85rem;margin-top:8px}
+
+/* responsive */
+@media (max-width:1020px){
+  .nav-links,.nav-cta{display:none}
+  .burger{display:inline-flex}
+  .mobile-menu{display:block;position:fixed;inset:76px 0 0 0;overflow-y:auto;background:var(--paper);padding:20px var(--gutter);opacity:0;transform:translateY(-8px);pointer-events:none;transition:.22s;z-index:49}
+  .menu-open .mobile-menu{opacity:1;transform:none;pointer-events:auto}
+  .mobile-menu a{display:block;font-family:var(--display);font-weight:800;letter-spacing:-.03em;font-size:2.2rem;text-decoration:none;padding:10px 0}
+  .mobile-menu .btn{display:inline-flex;padding:.95em 1.55em;margin-top:22px;font-family:var(--sans);font-size:1rem;letter-spacing:0;font-weight:700}
+  .bento{grid-template-columns:1fr}
+  .b-main{grid-row:auto;min-height:0}
+  .ba-slider{grid-row:auto;min-height:0;aspect-ratio:4/5}
+  .about-grid,.contact{grid-template-columns:1fr}
+  .about-photo{min-height:440px}
+  .values-grid{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .treat-grid{grid-template-columns:repeat(2,1fr)}
+  .testi-grid{grid-template-columns:1fr}
+  .lb-box{grid-template-columns:1fr;overflow:auto}
+  .lb-img img{max-height:62vh}
+  .lb-info{padding:22px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero h1{font-size:clamp(3rem,15vw,4.4rem)}
+  .values-grid,.grid{grid-template-columns:1fr}
+  .tile{min-height:0}
+  .treat-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:40px calc(var(--gutter) * -1) 0;padding:0 var(--gutter) 8px;scrollbar-width:none}
+  .treat-grid::-webkit-scrollbar{display:none}
+  .tcard{flex:0 0 78%;scroll-snap-align:start}
+  .filters{flex-wrap:nowrap;overflow-x:auto;margin-left:calc(var(--gutter) * -1);margin-right:calc(var(--gutter) * -1);padding:0 var(--gutter) 6px;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .filter{flex:none}
+  .testi-empty .smile{right:18px;top:-22px}
+  .testi-empty{margin-top:52px}
+  .kicker{font-size:.78rem}
+  .lb{padding:10px}
+  .lb-img img{max-height:52vh}
+  .lb-info{padding:18px 20px 22px;gap:10px}
+  .lb-info h3{font-size:1.5rem}
+  .lb-info p{font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="smile" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#fff"/><circle cx="32" cy="32" r="24" fill="currentColor"/><circle cx="24" cy="27" r="3" fill="#1E1424"/><circle cx="40" cy="27" r="3" fill="#1E1424"/><path d="M22 37c5 6 15 6 20 0" fill="none" stroke="#1E1424" stroke-width="3" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#inicio" class="nav-logo" aria-label="Dra. Annelie Bachmann, inicio"><img src="images/monograma-annelie.png" alt=""><span>Annelie Bachmann S.<small>Cirujana Dentista</small></span></a>
+    <ul class="nav-links">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#como-trabajo">Cómo trabajo</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#tratamientos">Tratamientos</a></li>
+      <li><a href="#testimonios">Testimonios</a></li>
+    </ul>
+    <a href="#contacto" class="btn btn-ink nav-cta">Agenda tu evaluación</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+  </div>
+</header>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Menú">
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#como-trabajo">Cómo trabajo</a>
+    <a href="#resultados">Resultados</a>
+    <a href="#tratamientos">Tratamientos</a>
+    <a href="#testimonios">Testimonios</a>
+    <a href="#contacto" class="btn btn-ink">Agenda tu evaluación</a>
+  </nav>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap bento">
+      <div class="b-main">
+        <span class="kicker">✦ Cirujana dentista · Armonización orofacial</span>
+        <div>
+          <h1>Realza lo que ya es tuyo.</h1>
+          <p class="lede">Tratamientos faciales naturales, diseñados a tu medida, para lograr tu mejor versión.</p>
+          <ul class="hero-chips">
+            <li>Resultados naturales</li>
+            <li>Atención personalizada</li>
+            <li>Espacio de confianza</li>
+          </ul>
+          <div class="actions">
+            <a href="#resultados" class="btn btn-ink">Ver resultados</a>
+            <a href="#sobre-mi" class="btn btn-line">Conóceme</a>
+          </div>
+        </div>
+      </div>
+      <div class="ba-slider" id="ba" style="--pos:50%">
+        <div class="ba-tabs" role="group" aria-label="Elegir caso">
+          <button class="ba-tab" aria-pressed="true" data-k="labios">Labios</button>
+          <button class="ba-tab" aria-pressed="false" data-k="rino">Rinomodelación</button>
+          <button class="ba-tab" aria-pressed="false" data-k="tercio">Tercio medio</button>
+        </div>
+        <img class="after" id="ba-after" src="images/slider/labios-despues.jpg" alt="Después del tratamiento">
+        <img class="before" id="ba-before" src="images/slider/labios-antes.jpg" alt="Antes del tratamiento">
+        <input class="ba-range" id="ba-range" type="range" min="0" max="100" value="50" aria-label="Desliza para comparar antes y después">
+        <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18-6-6 6-6M15 6l6 6-6 6"/></svg></span></div>
+        <svg class="smile pop d2" style="color:var(--lime)" aria-hidden="true"><use href="#smile"/></svg>
+        <span class="sticker ba-hint pop d3">Desliza para ver el cambio</span>
+        <span class="sticker ba-lbl l">Antes</span>
+        <span class="sticker ba-lbl r">Después</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Naturalidad</span><span>Confianza</span><span>Ética</span><span>Autenticidad</span><span>Atención personalizada</span>
+      <span>Naturalidad</span><span>Confianza</span><span>Ética</span><span>Autenticidad</span><span>Atención personalizada</span>
+    </div>
+  </div>
+
+  <section class="sec" id="sobre-mi">
+    <div class="wrap about-grid">
+      <div class="about-photo">
+        <div class="about-ph">
+          <span class="sticker hola">¡Hola! ✦</span>
+          <img class="portrait" src="images/annelie.png" alt="Dra. Annelie Bachmann, cirujana dentista">
+          <blockquote>“Mi trabajo no es cambiar tu cara, es realzar lo que ya es tuyo.”</blockquote>
+        </div>
+      </div>
+      <div class="about-copy">
+        <h2>Hola, soy Annelie</h2>
+        <p>Soy cirujana dentista de la Universidad de los Andes y me dedico exclusivamente a la estética facial. Me especialicé con el Diplomado Avanzado en Armonización Orofacial de ACHEOF.</p>
+        <p>Creo en una estética que acompaña y transforma desde la autenticidad. Antes de cualquier tratamiento, me tomo el tiempo de escucharte, estudiar tu rostro y diseñar un plan pensado solo para ti.</p>
+        <p>Mi objetivo es que salgas de la consulta sintiéndote tú, en tu mejor versión, y con la tranquilidad de estar en buenas manos.</p>
+        <ul class="creds">
+          <li><b>Cirujana Dentista</b>Universidad de los Andes</li>
+          <li><b>Diplomado Avanzado en Armonización Orofacial</b>ACHEOF</li>
+          <li><b>Dedicación exclusiva</b>Estética facial</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="como-trabajo" style="padding-top:0">
+    <div class="wrap">
+      <h2>Cómo trabajo</h2>
+      <div class="values-grid">
+        <div class="tile t1"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg></span><div><h3>Naturalidad</h3><p>Busco resultados armónicos que se vean frescos y reales, respetando tus rasgos y tu expresión.</p></div></div>
+        <div class="tile t2"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><div><h3>Atención personalizada</h3><p>No existen dos rostros iguales, por eso no existen dos planes iguales. Todo se diseña según tu anatomía, tus tiempos y lo que tú quieres.</p></div></div>
+        <div class="tile t3"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></span><div><h3>Confianza</h3><p>Te explico cada paso, resolvemos todas tus dudas y avanzamos a tu ritmo. Sin apuros y sin presión.</p></div></div>
+        <div class="tile t4"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l-3 7a4 4 0 0 0 6 0Zm14 0-3 7a4 4 0 0 0 6 0ZM5 8h14M8 21h8"/></svg></span><div><h3>Ética profesional</h3><p>Te recomiendo solo lo que realmente necesitas. Si un tratamiento no es para ti, te lo voy a decir.</p></div></div>
+        <div class="tile t5"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h3>Seguridad</h3><p>Evaluación previa, consentimiento informado, productos certificados y seguimiento después de cada procedimiento.</p></div></div>
+        <div class="tile t-quote"><div><p>Si nadie nota qué te hiciste, pero todos te ven mejor, lo logramos.</p><cite>Dra. Annelie Bachmann</cite></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="resultados" style="padding-top:0">
+    <div class="wrap">
+      <div class="results-head">
+        <div>
+          <h2>Resultados reales</h2>
+          <p class="lede">Casos de mis pacientes, publicados con su consentimiento.</p>
+        </div>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar por tratamiento"></div>
+      <div class="subfilters" id="subfilters" role="group" aria-label="Filtrar tercio medio" hidden></div>
+      <div class="grid" id="grid"></div>
+      <p class="disclaimer">Fotografías publicadas con autorización de cada paciente. Los resultados varían según cada persona.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="tratamientos" style="padding-top:0">
+    <div class="wrap">
+      <h2>Tratamientos</h2>
+      <p class="lede" style="margin-top:14px">Cada uno parte con una evaluación para definir juntos qué necesitas, y qué no.</p>
+      <div class="treat-grid" id="treat-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="testimonios" style="padding-top:0">
+    <div class="wrap">
+      <h2>Lo que dicen mis pacientes</h2>
+      <div id="testi"></div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2>Conversemos sobre tu rostro</h2>
+          <p class="lede">Escríbeme para agendar una evaluación o para propuestas profesionales.</p>
+          <div class="contact-links">
+            <a class="btn btn-white" id="mail-btn" href="mailto:abbachmann11@gmail.com" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/></svg>abbachmann11@gmail.com</a>
+            <a class="btn btn-line-w" href="https://instagram.com/dra.abachmann" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>@dra.abachmann</a>
+          </div>
+          <button class="copy-mail" id="copy-mail" type="button">Copiar correo</button>
+        </div>
+        <form class="form" id="form" novalidate>
+          <label>Nombre<input name="nombre" autocomplete="name" required></label>
+          <label>Motivo<select name="motivo"><option>Agendar evaluación</option><option>Propuesta laboral</option><option>Otro</option></select></label>
+          <label>Mensaje<textarea name="mensaje" placeholder="Cuéntame qué te gustaría mejorar o en qué te puedo ayudar"></textarea></label>
+          <button class="btn btn-ink" type="submit">Enviar con Gmail</button>
+          <p class="form-alt">¿No usas Gmail? <a href="#" id="mailto-alt">Ábrelo en tu app de correo</a></p>
+          <p class="form-note">Se abre una ventana con el mensaje listo; solo aprieta Enviar.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img src="images/logo-annelie-white.png" alt="Annelie Bachmann S., Cirujana Dentista">
+    <nav aria-label="Pie de página">
+      <a href="#sobre-mi">Sobre mí</a><a href="#resultados">Resultados</a><a href="#tratamientos">Tratamientos</a><a href="#contacto">Contacto</a><a href="https://instagram.com/dra.abachmann" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <small>© 2026 Dra. Annelie Bachmann San Nicolás · Cirujana Dentista</small>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Caso ampliado" aria-hidden="true">
+  <div class="lb-box">
+    <div class="lb-img"><img id="lb-img" alt=""></div>
+    <div class="lb-info">
+      <span class="tag" id="lb-cat"></span>
+      <h3 id="lb-note"></h3>
+      <p id="lb-desc"></p>
+      <p class="lb-count" id="lb-count"></p>
+      <div class="lb-nav">
+        <button class="lb-btn" id="lb-prev" aria-label="Caso anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button class="lb-btn" id="lb-next" aria-label="Caso siguiente"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <button class="lb-btn lb-close" id="lb-close" aria-label="Cerrar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+</div>
+
+<script>
+/* ========= EDITABLE =========
+   Testimonios reales (Instagram o libro de recomendaciones), por ejemplo:
+   { nombre: "Camila", texto: "Me encantó cómo quedé...", fuente: "Instagram" }          */
+const TESTIMONIOS = [];
+const EMAIL = "abbachmann11@gmail.com";
+/* ============================ */
+
+const COLORS = {"Toxina botulínica":"var(--ice)","Tercio medio":"var(--butter)","Rinomodelación":"var(--peri)","Labios":"var(--blush)","Mentón":"var(--lime)","Peeling + Pink Glow":"var(--peach)","Código de barras":"var(--lav)"};
+const CASES = [
+ ["labios-01","Labios","h","","Hidratación y definición sutil"],
+ ["rino-01","Rinomodelación","h","","Perfil más armónico sin cirugía"],
+ ["tercio-01","Tercio medio","h","Surcos","Soporte facial y suavizado de surcos"],
+ ["peeling-01","Peeling + Pink Glow","h","","Piel más uniforme y luminosa"],
+ ["labios-02","Labios","h","","Volumen suave, proporción respetada"],
+ ["menton-01","Mentón","h","","Proyección de mentón para equilibrar el perfil"],
+ ["rino-02","Rinomodelación","h","Paciente masculino","Corrección del dorso nasal"],
+ ["tercio-03","Tercio medio","h","Ojeras","Ojeras más suaves, mirada fresca"],
+ ["codigo-01","Código de barras","v","","Suavizado de líneas finas peribucales"],
+ ["labios-03","Labios","h","","Perfilado natural del contorno"],
+ ["toxina-01","Toxina botulínica","h","","Suavizado de líneas de expresión"],
+ ["rino-03","Rinomodelación","h","","Perfil equilibrado"],
+ ["tercio-02","Tercio medio","h","Surcos","Rostro más descansado"],
+ ["peeling-02","Peeling + Pink Glow","h","","Mejora de manchas y tono"],
+ ["labios-04","Labios","h","Paciente masculino","Hidratación natural en labios masculinos"],
+ ["rino-04","Rinomodelación","h","","Armonización de perfil"],
+ ["tercio-04","Tercio medio","h","Ojeras y surcos","Reestructuración y soporte del tercio medio"],
+ ["labios-05","Labios","h","","Definición y armonía labial"],
+ ["peeling-03","Peeling + Pink Glow","h","","Textura y luminosidad renovadas"],
+ ["rino-05","Rinomodelación","h","","Dorso más recto y natural"],
+ ["labios-06","Labios","h","","Más hidratación, misma esencia"]
+].map(([f,cat,l,tag,note]) => ({src:`images/cases/${f}.jpg`,cat,layout:l==="v"?"vertical":"horizontal",tag,note}));
+
+const TREATMENTS = [
+  ["Toxina botulínica","Suaviza las líneas de expresión de frente, entrecejo y patas de gallo, manteniendo la naturalidad de tus gestos."],
+  ["Tercio medio","Reestructuración y soporte facial para disimular ojeras y surco nasogeniano."],
+  ["Rinomodelación","Armonización del perfil nasal sin cirugía."],
+  ["Labios","Hidratación, definición o volumen suave, siempre en proporción con tu rostro."],
+  ["Proyección de mentón","Mejora la proyección del mentón para equilibrar el perfil.","Mentón"],
+  ["Peeling + Pink Glow","Renovación de la piel para mejorar textura, manchas, tono y luminosidad."],
+  ["Código de barras","Suavizado de las líneas finas peribucales."]
+];
+const CATS = ["Todos","Toxina botulínica","Tercio medio","Rinomodelación","Labios","Mentón","Peeling + Pink Glow","Código de barras"];
+const ALT = {"Toxina botulínica":"toxina botulínica","Tercio medio":"tratamiento de tercio medio","Rinomodelación":"rinomodelación","Labios":"tratamiento de labios","Mentón":"proyección de mentón","Peeling + Pink Glow":"peeling y Pink Glow","Código de barras":"tratamiento de código de barras"};
+
+const $ = s => document.querySelector(s);
+let cat = "Todos", sub = null, visible = [], idx = 0, lastFocus = null;
+
+/* nav */
+const burger = $("#burger");
+burger.addEventListener("click", () => {
+  const open = document.body.classList.toggle("menu-open");
+  burger.setAttribute("aria-expanded", open);
+  burger.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+});
+document.querySelectorAll(".mobile-menu a").forEach(a => a.addEventListener("click", () => {
+  document.body.classList.remove("menu-open"); burger.setAttribute("aria-expanded", false);
+}));
+
+/* before/after slider */
+const ba = $("#ba"), range = $("#ba-range");
+const setPos = v => ba.style.setProperty("--pos", v + "%");
+range.addEventListener("input", () => { setPos(range.value); ba.classList.add("touched"); });
+ba.querySelectorAll(".ba-tab").forEach(t => t.addEventListener("click", () => {
+  ba.querySelectorAll(".ba-tab").forEach(x => x.setAttribute("aria-pressed", x === t));
+  $("#ba-before").src = `images/slider/${t.dataset.k}-antes.jpg`;
+  $("#ba-after").src = `images/slider/${t.dataset.k}-despues.jpg`;
+  range.value = 50; setPos(50);
+}));
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const keys = [50, 22, 78, 50]; let k = 0, t0 = null;
+  const step = ts => { if (ba.classList.contains("touched")) return;
+    if (t0 === null) t0 = ts; const p = Math.min((ts - t0) / 700, 1);
+    const e = p < .5 ? 2*p*p : 1 - Math.pow(-2*p + 2, 2) / 2;
+    const v = keys[k] + (keys[k+1] - keys[k]) * e; setPos(v); range.value = v;
+    if (p === 1) { k++; t0 = null; if (k >= keys.length - 1) return; }
+    requestAnimationFrame(step); };
+  setTimeout(() => requestAnimationFrame(step), 900);
+}
+
+/* filters */
+const filters = $("#filters"), subs = $("#subfilters");
+filters.innerHTML = CATS.map(c => `<button class="filter" aria-pressed="${c===cat}" data-c="${c}" style="--c:${COLORS[c]||"var(--ink)"}">${c==="Todos"?"":"<i></i>"}${c}</button>`).join("");
+subs.innerHTML = ["Ojeras","Surcos"].map(s => `<button class="sub" aria-pressed="false" data-s="${s}">${s}</button>`).join("");
+filters.addEventListener("click", e => {
+  const b = e.target.closest(".filter"); if (!b) return;
+  cat = b.dataset.c; sub = null;
+  filters.querySelectorAll(".filter").forEach(x => x.setAttribute("aria-pressed", x === b));
+  subs.querySelectorAll(".sub").forEach(x => x.setAttribute("aria-pressed", false));
+  subs.hidden = cat !== "Tercio medio";
+  render();
+});
+subs.addEventListener("click", e => {
+  const b = e.target.closest(".sub"); if (!b) return;
+  sub = sub === b.dataset.s ? null : b.dataset.s;
+  subs.querySelectorAll(".sub").forEach(x => x.setAttribute("aria-pressed", x.dataset.s === sub));
+  render();
+});
+const tagHTML = c => `${c.cat}${c.tag ? ` <em>· ${c.tag}</em>` : ""}`;
+function render(){
+  visible = CASES.filter(c => (cat === "Todos" || c.cat === cat) && (!sub || c.tag.includes(sub)));
+  $("#grid").innerHTML = visible.map((c,i) => `
+    <button class="case" data-i="${i}" aria-label="Ver caso: ${c.cat}, ${c.note}">
+      <div class="case-img ${c.layout === "vertical" ? "v" : "h"}">
+        <img src="${c.src}" alt="Antes y después de ${ALT[c.cat]}" loading="lazy" decoding="async">
+        <span class="ba b">Antes</span><span class="ba a">Después</span>
+      </div>
+      <div class="case-meta">
+        <span class="tag" style="--c:${COLORS[c.cat]}">${tagHTML(c)}</span>
+        <span class="case-note">${c.note}</span>
+      </div>
+    </button>`).join("");
+}
+$("#grid").addEventListener("click", e => { const b = e.target.closest(".case"); if (b) openLb(+b.dataset.i); });
+render();
+
+/* lightbox */
+const lb = $("#lb");
+function show(i){
+  idx = (i + visible.length) % visible.length;
+  const c = visible[idx];
+  $("#lb-img").src = c.src; $("#lb-img").alt = `Antes y después de ${ALT[c.cat]}`;
+  $("#lb-cat").innerHTML = tagHTML(c); $("#lb-cat").style.setProperty("--c", COLORS[c.cat]);
+  $("#lb-note").textContent = c.note;
+  $("#lb-desc").textContent = c.layout === "vertical" ? "Arriba: antes. Abajo: después." : "Izquierda: antes. Derecha: después.";
+  $("#lb-count").textContent = `Caso ${idx+1} de ${visible.length}`;
+}
+function openLb(i){ lastFocus = document.activeElement; show(i); lb.classList.add("open"); lb.setAttribute("aria-hidden","false"); document.body.style.overflow="hidden"; $("#lb-close").focus(); }
+function closeLb(){ lb.classList.remove("open"); lb.setAttribute("aria-hidden","true"); document.body.style.overflow=""; lastFocus && lastFocus.focus(); }
+$("#lb-close").onclick = closeLb; $("#lb-prev").onclick = () => show(idx-1); $("#lb-next").onclick = () => show(idx+1);
+lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+addEventListener("keydown", e => {
+  if (!lb.classList.contains("open")) return;
+  if (e.key === "Escape") closeLb();
+  if (e.key === "ArrowLeft") show(idx-1);
+  if (e.key === "ArrowRight") show(idx+1);
+  if (e.key === "Tab") { const f=[...lb.querySelectorAll("button")], first=f[0], last=f[f.length-1];
+    if (e.shiftKey && document.activeElement===first){last.focus();e.preventDefault();}
+    else if (!e.shiftKey && document.activeElement===last){first.focus();e.preventDefault();} }
+});
+let tx = null;
+lb.addEventListener("touchstart", e => tx = e.touches[0].clientX, {passive:true});
+lb.addEventListener("touchend", e => { if (tx===null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1)); tx = null; });
+
+/* treatments */
+$("#treat-grid").innerHTML = TREATMENTS.map(([t,d,k]) => `<div class="tcard" style="--c:${COLORS[k||t]}"><h3>${t}</h3><p>${d}</p><a href="#contacto">Consultar</a></div>`).join("");
+
+/* testimonials */
+$("#testi").innerHTML = TESTIMONIOS.length
+  ? `<div class="testi-grid">${TESTIMONIOS.map(t => `<blockquote class="testi"><p>“${t.texto}”</p><footer><b>${t.nombre}</b>${t.fuente ? ` · ${t.fuente}` : ""}</footer></blockquote>`).join("")}</div>`
+  : `<div class="testi-empty"><svg class="smile" style="color:var(--blush)" aria-hidden="true"><use href="#smile"/></svg><p>Lee las experiencias de mis pacientes en Instagram.</p><a class="btn btn-ink" href="https://instagram.com/dra.abachmann" target="_blank" rel="noopener">Ver en Instagram</a></div>`;
+
+/* contact: Gmail compose (funciona en cualquier navegador) + alternativa mailto */
+const gmail = (su, body) => `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=${encodeURIComponent(su)}&body=${encodeURIComponent(body)}`;
+const mailto = (su, body) => `mailto:${EMAIL}?subject=${encodeURIComponent(su)}&body=${encodeURIComponent(body)}`;
+const openUrl = url => { const w = window.open(url, "_blank", "noopener"); if (!w) location.href = url; };
+$("#mail-btn").href = gmail("Consulta desde la web", "Hola Dra. Annelie,\n\n");
+$("#copy-mail").addEventListener("click", async e => {
+  try { await navigator.clipboard.writeText(EMAIL); e.target.textContent = "Correo copiado ✓"; }
+  catch { e.target.textContent = EMAIL; }
+});
+function draft(){
+  const f = new FormData($("#form")), nombre = (f.get("nombre")||"").trim();
+  if (!nombre) { const n=$("#form").nombre; n.setCustomValidity("Escribe tu nombre"); n.reportValidity(); n.focus(); return null; }
+  return { su: `${f.get("motivo")} · ${nombre}`, body: `Hola Dra. Annelie,\n\n${f.get("mensaje")||""}\n\n${nombre}` };
+}
+$("#form").addEventListener("submit", e => { e.preventDefault(); const d = draft(); if (d) openUrl(gmail(d.su, d.body)); });
+$("#mailto-alt").addEventListener("click", e => { e.preventDefault(); const d = draft(); if (d) location.href = mailto(d.su, d.body); });
+$("#form").nombre.addEventListener("input", e => e.target.setCustomValidity(""));
+</script>
+</body>
+</html>
