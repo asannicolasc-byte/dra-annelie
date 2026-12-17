@@ -7,9 +7,9 @@
 <meta name="description" content="Cirujana dentista dedicada a la estética facial. Tratamientos faciales naturales, diseñados a tu medida, para lograr tu mejor versión.">
 <meta property="og:title" content="Dra. Annelie Bachmann | Armonización orofacial natural">
 <meta property="og:description" content="Tratamientos faciales naturales, diseñados a tu medida, para lograr tu mejor versión.">
-<meta property="og:image" content="images/cases/labios-01.jpg">
+<meta property="og:image" content="labios-01.jpg">
 <meta name="color-scheme" content="light">
-<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -290,7 +290,7 @@ h3{font-size:1.45rem;letter-spacing:-.02em;line-height:1.05}
 
 <header class="nav">
   <div class="wrap nav-in">
-    <a href="#inicio" class="nav-logo" aria-label="Dra. Annelie Bachmann, inicio"><img src="images/monograma-annelie.png" alt=""><span>Annelie Bachmann S.<small>Cirujana Dentista</small></span></a>
+    <a href="#inicio" class="nav-logo" aria-label="Dra. Annelie Bachmann, inicio"><img src="monograma-annelie.png" alt=""><span>Annelie Bachmann S.<small>Cirujana Dentista</small></span></a>
     <ul class="nav-links">
       <li><a href="#sobre-mi">Sobre mí</a></li>
       <li><a href="#como-trabajo">Cómo trabajo</a></li>
@@ -336,8 +336,8 @@ h3{font-size:1.45rem;letter-spacing:-.02em;line-height:1.05}
           <button class="ba-tab" aria-pressed="false" data-k="rino">Rinomodelación</button>
           <button class="ba-tab" aria-pressed="false" data-k="tercio">Tercio medio</button>
         </div>
-        <img class="after" id="ba-after" src="images/slider/labios-despues.jpg" alt="Después del tratamiento">
-        <img class="before" id="ba-before" src="images/slider/labios-antes.jpg" alt="Antes del tratamiento">
+        <img class="after" id="ba-after" src="labios-despues.jpg" alt="Después del tratamiento">
+        <img class="before" id="ba-before" src="labios-antes.jpg" alt="Antes del tratamiento">
         <input class="ba-range" id="ba-range" type="range" min="0" max="100" value="50" aria-label="Desliza para comparar antes y después">
         <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18-6-6 6-6M15 6l6 6-6 6"/></svg></span></div>
         <svg class="smile pop d2" style="color:var(--lime)" aria-hidden="true"><use href="#smile"/></svg>
@@ -360,7 +360,7 @@ h3{font-size:1.45rem;letter-spacing:-.02em;line-height:1.05}
       <div class="about-photo">
         <div class="about-ph">
           <span class="sticker hola">¡Hola! ✦</span>
-          <img class="portrait" src="images/annelie.png" alt="Dra. Annelie Bachmann, cirujana dentista">
+          <img class="portrait" src="annelie.png" alt="Dra. Annelie Bachmann, cirujana dentista">
           <blockquote>“Mi trabajo no es cambiar tu cara, es realzar lo que ya es tuyo.”</blockquote>
         </div>
       </div>
@@ -449,7 +449,7 @@ h3{font-size:1.45rem;letter-spacing:-.02em;line-height:1.05}
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <img src="images/logo-annelie-white.png" alt="Annelie Bachmann S., Cirujana Dentista">
+    <img src="logo-annelie-white.png" alt="Annelie Bachmann S., Cirujana Dentista">
     <nav aria-label="Pie de página">
       <a href="#sobre-mi">Sobre mí</a><a href="#resultados">Resultados</a><a href="#tratamientos">Tratamientos</a><a href="#contacto">Contacto</a><a href="https://instagram.com/dra.abachmann" target="_blank" rel="noopener">Instagram</a>
     </nav>
@@ -505,7 +505,7 @@ const CASES = [
  ["peeling-03","Peeling + Pink Glow","h","","Textura y luminosidad renovadas"],
  ["rino-05","Rinomodelación","h","","Dorso más recto y natural"],
  ["labios-06","Labios","h","","Más hidratación, misma esencia"]
-].map(([f,cat,l,tag,note]) => ({src:`images/cases/${f}.jpg`,cat,layout:l==="v"?"vertical":"horizontal",tag,note}));
+].map(([f,cat,l,tag,note]) => ({src:`${f}.jpg`,cat,layout:l==="v"?"vertical":"horizontal",tag,note}));
 
 const TREATMENTS = [
   ["Toxina botulínica","Suaviza las líneas de expresión de frente, entrecejo y patas de gallo, manteniendo la naturalidad de tus gestos."],
@@ -539,8 +539,8 @@ const setPos = v => ba.style.setProperty("--pos", v + "%");
 range.addEventListener("input", () => { setPos(range.value); ba.classList.add("touched"); });
 ba.querySelectorAll(".ba-tab").forEach(t => t.addEventListener("click", () => {
   ba.querySelectorAll(".ba-tab").forEach(x => x.setAttribute("aria-pressed", x === t));
-  $("#ba-before").src = `images/slider/${t.dataset.k}-antes.jpg`;
-  $("#ba-after").src = `images/slider/${t.dataset.k}-despues.jpg`;
+  $("#ba-before").src = `${t.dataset.k}-antes.jpg`;
+  $("#ba-after").src = `${t.dataset.k}-despues.jpg`;
   range.value = 50; setPos(50);
 }));
 if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
